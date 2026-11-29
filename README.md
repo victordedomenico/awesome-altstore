@@ -76,6 +76,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 - [raw.githubusercontent.com/qnblackcat/AltStore/gh-pages/apps.json](https://raw.githubusercontent.com/qnblackcat/AltStore/gh-pages/apps.json) — **QnBlackCat** : GitHub Pages-hosted source for Qn tweaks.
 - [raw.githubusercontent.com/RajnishOne/qbitconnect-releases/main/altstore-pal.json](https://raw.githubusercontent.com/RajnishOne/qbitconnect-releases/main/altstore-pal.json) — **qBitConnect** : Official PAL source for qBitConnect, an alternative qBittorrent client for iOS.
 - [raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json](https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json) — AltStoreRus source (translated/localized apps).
+- [Forma](https://raw.githubusercontent.com/Wasodi1536/forma-ios/main/altstore.json) — AltStore Classic source for an iPhone music player that combines YouTube Music, SoundCloud and Hitmo in shared playlists.
 - [repo.apptesters.org](https://repo.apptesters.org) — **App Testers Repo** : Reference repo with 2300+ IPA files (games and apps) compatible with iOS 14–17, ready to install.
 - [repo.starfiles.co/public?gbox](https://repo.starfiles.co/public?gbox) — **Starfiles Community Repo** : Massive collection (1000+ IPAs) including cracked apps, tweaks and jailbreak tools. Compatible with GBox IPA Installer.
 - [stikdebug.xyz/apps.json](https://stikdebug.xyz/apps.json) — **StikDebug** : Source for StikDebug, a network debugging and HTTP inspection tool for iOS.
