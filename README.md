@@ -94,6 +94,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 
 - [explore.alt.store/directory](https://explore.alt.store/directory) — Official AltStore PAL directory to discover apps and sources (mainly EU).
 - [altsource.by.lao.sb/browse/](https://altsource.by.lao.sb/browse/) — AltStore source browser: paste any `.json` URL to preview its content before adding it.
+- [beamipa.app](https://beamipa.app) — Native macOS app to wirelessly sign and sideload `.ipa` files and AltStore JSON sources onto iOS, iPadOS, and Apple TV.
 - [r/sideloaded](https://reddit.com/r/sideloaded) — iOS sideloading subreddit, great for finding recent repos.
 - [r/AltStore](https://reddit.com/r/AltStore) — Official AltStore subreddit, news and source recommendations.
 
