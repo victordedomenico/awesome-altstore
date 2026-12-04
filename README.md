@@ -46,7 +46,6 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 - [courtpredict-ios.web.app/PALSource.json](https://courtpredict-ios.web.app/PALSource.json) — **CourtPredict** : PAL source for the CourtPredict iOS project.
 - [esound.app/downloads/source.json](https://esound.app/downloads/source.json) — **eSound** : Official source for the eSound app (alternative music streaming).
 - [floridaman7588.me/altjb/altsource.json](https://floridaman7588.me/altjb/altsource.json) — **FloridaMan Source** : Legacy source offering old versions of unc0ver, Chimera, Sileo and PlankFilza.
-- [flyinghead.github.io/flycast-builds/altstore.json](https://flyinghead.github.io/flycast-builds/altstore.json) — **Flyinghead Repository** : Flycast builds — a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator for iOS.
 - [foxxoccino.github.io/PALSource.json](https://foxxoccino.github.io/PALSource.json) — Foxxoccino's personal PAL source hosted on GitHub Pages.
 - [get.furaffinity.app/altstore](https://get.furaffinity.app/altstore) — AltStore source used to distribute apps associated with the FurAffinity project.
 - [hann8n.github.io/JackCracks/MovieboxPro.json](https://hann8n.github.io/JackCracks/MovieboxPro.json) — Specialized source (e.g. MovieBox Pro).
