@@ -53,6 +53,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 - [i.cizzuk.net/altstore/source.pal.json](https://i.cizzuk.net/altstore/source.pal.json) — Cizzuk's personal source, compatible with AltStore PAL.
 - [ipa.cypwn.xyz/cypwn.json](https://ipa.cypwn.xyz/cypwn.json) — **CyPwn IPA Library** : Large selection of tweaked IPAs, cracked apps, TIPA files for TrollStore and DEB files for jailbreak.
 - [ish.app/altstore.json](https://ish.app/altstore.json) — **iSH AltStore Repo** : Native Linux shell environment on iOS via a user-mode x86 emulator.
+- [kb01111.github.io/Sideload-Sources](https://kb01111.github.io/Sideload-Sources/) — **Kevin's GitHub Sideload Source** : 48 direct upstream GitHub Release IPAs for SideStore/AltStore — emulators, open-source apps, tweaked clients and developer tools, auto-updated every six hours.
 - [marketplace.altstore.io](https://marketplace.altstore.io) — **AltStore Marketplace** : Official AltStore PAL marketplace to discover and install apps.
 - [pal.getutm.app/config.json](https://pal.getutm.app/config.json) — **UTM (PAL)** : UTM source compatible with AltStore PAL.
 - [partyknights.app/source](https://partyknights.app/source) — **Party Knights** : Official source for the Party Knights iOS game.
