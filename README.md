@@ -44,6 +44,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 - [community-apps.sidestore.io/sidecommunity.json](https://community-apps.sidestore.io/sidecommunity.json) — **SideStore Community Store** : Official SideStore source featuring Delta, PPSSPP, Mini vMac, unc0ver and many more.
 - [content-download-egs.distro.on.epicgames.com/iOS/altstore/source.json](https://content-download-egs.distro.on.epicgames.com/iOS/altstore/source.json) — **Epic Games Store** : Official Epic Games iOS source distributed via AltStore.
 - [courtpredict-ios.web.app/PALSource.json](https://courtpredict-ios.web.app/PALSource.json) — **CourtPredict** : PAL source for the CourtPredict iOS project.
+- [eabusham2.github.io/altsource/apps.json](https://eabusham2.github.io/altsource/apps.json) — **Eabusham2's Apps** : Open-source iPhone apps built from public GitHub repos: HorizonCamera and TrueCamera cameras, Motion Camera and the PocketPilot on-device assistant.
 - [esound.app/downloads/source.json](https://esound.app/downloads/source.json) — **eSound** : Official source for the eSound app (alternative music streaming).
 - [floridaman7588.me/altjb/altsource.json](https://floridaman7588.me/altjb/altsource.json) — **FloridaMan Source** : Legacy source offering old versions of unc0ver, Chimera, Sileo and PlankFilza.
 - [flyinghead.github.io/flycast-builds/altstore.json](https://flyinghead.github.io/flycast-builds/altstore.json) — **Flyinghead Repository** : Flycast builds — a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator for iOS.
