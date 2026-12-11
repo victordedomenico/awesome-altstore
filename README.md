@@ -88,6 +88,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 - [www.appfair.net/fairapps-ios.json](https://www.appfair.net/fairapps-ios.json) — **AppFair** : Alternative compatible marketplace.
 - [www.cranci.tech/PAL.json](https://www.cranci.tech/PAL.json) — PAL source from Cranci, an independent iOS developer.
 - [xitrix.github.io/iTorrent/AltStoreEU.json](https://xitrix.github.io/iTorrent/AltStoreEU.json) — **iTorrent** : Official source for iTorrent, a native BitTorrent client for iOS.
+- [yabdelsa2862-lab.github.io/EmuPC/source.json](https://yabdelsa2862-lab.github.io/EmuPC/source.json) — **EmuPC** : Free, open-source PC emulator for iPhone and iPad that runs Windows games from Steam, GOG and Epic, with DirectX 9 to 12 on Metal (JIT required).
 
 ## Useful Resources
 
