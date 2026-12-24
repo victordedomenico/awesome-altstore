@@ -81,6 +81,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 - [stikdebug.xyz/apps.json](https://stikdebug.xyz/apps.json) — **StikDebug** : Source for StikDebug, a network debugging and HTTP inspection tool for iOS.
 - [taurine.app/altstore/taurinestore.json](https://taurine.app/altstore/taurinestore.json) — **Taurine Repo** : Official source for the Taurine jailbreak (iOS 14–14.3), installs Sileo as the package manager.
 - [theodyssey.dev/altstore/odysseysource.json](https://theodyssey.dev/altstore/odysseysource.json) — **Odyssey Repo** : Official source for the Odyssey jailbreak (iOS 13–13.7), recommended by the developers.
+- [udidsign.com/repo/signa.json](https://udidsign.com/repo/signa.json) — **Signa Official Source** : Official AltStore v2 source for [Signa](https://github.com/zwsn/Signa), an open-source (GPL-3.0) SwiftUI on-device IPA signer for iOS 17+.
 - [vvpapps.b-cdn.net/source.json](https://vvpapps.b-cdn.net/source.json) — CDN-hosted source for VVP apps.
 - [web.archive.org/web/20210225095501if_/https://appybois.com/](https://web.archive.org/web/20210225095501if_/https://appybois.com/) — **AppyBois** (Archive) : Historical source, accessible via Wayback Machine.
 - [weztling.se/altstore.json](https://weztling.se/altstore.json) — Weztling's personal AltStore source (Swedish developer).
