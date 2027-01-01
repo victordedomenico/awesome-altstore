@@ -6,6 +6,7 @@ A curated awesome list of AltStore sources (JSON repositories) to easily discove
 
 ## Table of Contents
 
+- [raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/source.json](https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/source.json) — **Pudd1e** : Official source for the non-jailbreak iOS/iPadOS customization toolbox with MobileGestalt presets, backups, profiles, and on-device tools.
 - [Sources](#sources)
 - [Useful Resources](#useful-resources)
 - [How to Use](#how-to-use)
